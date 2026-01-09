@@ -1,0 +1,269 @@
+/* =========================
+   Reset & Base
+   ========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Noto Sans TC", sans-serif;
+  background: #f6eaa3;
+  color: #1a2a7a;
+}
+
+/* =========================
+   Hero
+   ========================= */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+
+  width: 90%;
+  max-width: 1200px;
+  margin-inline: auto;
+
+  padding-block: 80px;
+  position: relative;
+
+  transition: transform 0.35s ease;
+}
+
+.hero:hover {
+  transform: translateY(-8px);
+}
+
+.hero-content {
+  text-align: left;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.hero h3 {
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 20px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 100px;
+}
+
+/* Buttons */
+
+.btn {
+  padding: 12px 26px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.blue {
+  background: #3c8ddb;
+  color: #fff;
+}
+
+.green {
+  background: #3cbf7a;
+  color: #fff;
+}
+
+/* Hero Image */
+
+.hero-img img {
+  width: 100%;
+  height: auto;
+  border-radius: 24px;
+  display: block;
+  cursor: pointer;
+
+  transition: transform 0.3s ease;
+}
+
+.hero-img img:hover {
+  transform: translateY(-10px);
+}
+
+.hero-img img:active {
+  transform: translateY(-4px);
+}
+
+/* Scroll Arrow */
+
+.scroll {
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.scroll img {
+  width: 70px;
+  cursor: pointer;
+
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.scroll img:hover {
+  transform: translateY(-3px);
+  filter: brightness(0.85);
+}
+
+/* =========================
+   Navigation
+   ========================= */
+
+.nav {
+  background: #fff;
+  padding: 15px;
+  margin-top: 80px;
+
+  display: flex;
+  justify-content: flex-end;
+  gap: 25px;
+  font-weight: bold;
+}
+
+.nav a {
+  border: 2px solid #000;
+  padding: 6px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+
+  transition: transform 0.2s ease;
+}
+
+.nav a:hover {
+  transform: translateY(-3px);
+}
+
+/* =========================
+   Cards
+   ========================= */
+
+.cards {
+  width: 90%;
+  max-width: 1200px;
+  margin-inline: auto;
+  margin-top: 40px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 15px;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 16px;
+
+  transition: transform 0.25s ease;
+}
+
+.card:hover img {
+  transform: scale(1.03);
+}
+
+.card h4 {
+  margin: 15px 0 8px;
+}
+
+.card p {
+  font-size: 14px;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+/* Card Button */
+
+.card-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 15px 0;
+
+  border: none;
+  border-radius: 20px;
+  background-color: #3c8ddb;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.card-btn:hover {
+  background-color: #2f78c7;
+  transform: translateY(-2px);
+}
+
+.card-btn:active {
+  transform: translateY(0);
+}
+
+/* =========================
+   Anchor Offset
+   ========================= */
+
+#cards {
+  scroll-margin-top: 48px;
+}
+/* =========================
+   Hover 陰影補回（交件用）
+   ========================= */
+
+/* 共用按鈕 hover 陰影 */
+.btn:hover,
+.card-btn:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}
+
+/* Hero 主視覺圖片 hover 陰影 */
+.hero-img img:hover {
+  box-shadow: 0 18px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* 卡片圖片 hover 陰影（輕一點） */
+.card:hover img {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+/* =========================
+   Navigation 陰影
+   ========================= */
+
+/* 導覽列本體陰影 */
+.nav {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+/* 導覽列按鈕 hover 陰影加強 */
+.nav a:hover {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
